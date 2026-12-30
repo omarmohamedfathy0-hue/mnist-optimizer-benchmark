@@ -1,0 +1,103 @@
+{
+  "steps": 1000,
+  "seed": 42,
+  "batch_size": 128,
+  "training_size": 50000,
+  "validation_size": 10000,
+  "history": [
+    {
+      "step": 100,
+      "validation_accuracy": {
+        "sgd": 0.5653,
+        "momentum": 0.8668,
+        "adagrad": 0.9152,
+        "adam": 0.9077
+      }
+    },
+    {
+      "step": 200,
+      "validation_accuracy": {
+        "sgd": 0.7584,
+        "momentum": 0.9037,
+        "adagrad": 0.9375,
+        "adam": 0.9311
+      }
+    },
+    {
+      "step": 300,
+      "validation_accuracy": {
+        "sgd": 0.7943,
+        "momentum": 0.9242,
+        "adagrad": 0.9444,
+        "adam": 0.942
+      }
+    },
+    {
+      "step": 400,
+      "validation_accuracy": {
+        "sgd": 0.8205,
+        "momentum": 0.9327,
+        "adagrad": 0.9505,
+        "adam": 0.9501
+      }
+    },
+    {
+      "step": 500,
+      "validation_accuracy": {
+        "sgd": 0.8315,
+        "momentum": 0.9388,
+        "adagrad": 0.9536,
+        "adam": 0.9536
+      }
+    },
+    {
+      "step": 600,
+      "validation_accuracy": {
+        "sgd": 0.8414,
+        "momentum": 0.942,
+        "adagrad": 0.9554,
+        "adam": 0.9602
+      }
+    },
+    {
+      "step": 700,
+      "validation_accuracy": {
+        "sgd": 0.8464,
+        "momentum": 0.9424,
+        "adagrad": 0.9558,
+        "adam": 0.9561
+      }
+    },
+    {
+      "step": 800,
+      "validation_accuracy": {
+        "sgd": 0.8467,
+        "momentum": 0.9441,
+        "adagrad": 0.956,
+        "adam": 0.9612
+      }
+    },
+    {
+      "step": 900,
+      "validation_accuracy": {
+        "sgd": 0.8496,
+        "momentum": 0.9446,
+        "adagrad": 0.9565,
+        "adam": 0.963
+      }
+    },
+    {
+      "step": 1000,
+      "validation_accuracy": {
+        "sgd": 0.8521,
+        "momentum": 0.9453,
+        "adagrad": 0.9572,
+        "adam": 0.965
+      }
+    }
+  ],
+  "selected": "adam",
+  "test_size": 10000,
+  "test_accuracy": 0.968,
+  "numpy": "2.4.4"
+}

@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env*
+.DS_Store
+.idea/
+.vscode/
+data/
+runs/
+*.gz
+*.pkl
+*.npz
+*.npy
+*.pem
+*.key
+
