@@ -1,5 +1,7 @@
 # MNIST optimizer benchmark
 
+[![Numerical regression tests](https://github.com/omarmohamedfathy0-hue/mnist-optimizer-benchmark/actions/workflows/tests.yml/badge.svg)](https://github.com/omarmohamedfathy0-hue/mnist-optimizer-benchmark/actions/workflows/tests.yml)
+
 How much does the optimizer change digit recognition when four networks start with identical weights and see the same minibatches? This NumPy experiment implements forward propagation, backpropagation, and four update rules for a fully connected network. It builds on a classroom exercise and uses a separate validation set to choose which model gets tested.
 
 ## Results
@@ -44,4 +46,6 @@ python benchmark.py --data data --seed 42 --steps 1000
 ~~~
 
 The tests run on generated inputs, including a finite-difference check for every weight and bias in a small network. The benchmark writes `runs/results.json` by default. Use `--steps 20` for a quick check. For an exact comparison, the reference run used Python 3.12, NumPy 2.4.4 and single-threaded BLAS. Hardware and numerical libraries can affect training.
+
+GitHub Actions runs these numerical regression tests on Python 3.11 and 3.12 for every push to main and every pull request. The checks use generated inputs and do not download MNIST or retrain the full benchmark.
 
